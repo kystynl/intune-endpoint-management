@@ -1,0 +1,57 @@
+{
+  "name": "Windows-Hello-for-Business-Cloud-Trust",
+  "description": "Enables Windows Hello for Business for users with PIN recovery and Cloud Trust for on-premises authentication.",
+  "platforms": "windows10",
+  "technologies": "mdm",
+  "settingCount": 2,
+  "settings": [
+    {
+      "settingInstance": {
+        "@odata.type": "#microsoft.graph.deviceManagementConfigurationGroupSettingCollectionInstance",
+        "settingDefinitionId": "device_vendor_msft_passportforwork_{tenantid}",
+        "groupSettingCollectionValue": [
+          {
+            "children": [
+              {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "device_vendor_msft_passportforwork_{tenantid}_policies_usecloudtrustforonpremauth",
+                "choiceSettingValue": {
+                  "value": "device_vendor_msft_passportforwork_{tenantid}_policies_usecloudtrustforonpremauth_true",
+                  "children": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "settingInstance": {
+        "@odata.type": "#microsoft.graph.deviceManagementConfigurationGroupSettingCollectionInstance",
+        "settingDefinitionId": "user_vendor_msft_passportforwork_{tenantid}",
+        "groupSettingCollectionValue": [
+          {
+            "children": [
+              {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_vendor_msft_passportforwork_{tenantid}_policies_enablepinrecovery",
+                "choiceSettingValue": {
+                  "value": "user_vendor_msft_passportforwork_{tenantid}_policies_enablepinrecovery_true",
+                  "children": []
+                }
+              },
+              {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_vendor_msft_passportforwork_{tenantid}_policies_usepassportforwork",
+                "choiceSettingValue": {
+                  "value": "user_vendor_msft_passportforwork_{tenantid}_policies_usepassportforwork_true",
+                  "children": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
